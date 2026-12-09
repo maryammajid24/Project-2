@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="FORM / FUTURE — a fictional exhibition of art, space and material design." name="description">
+    <title>Contact — FORM / FUTURE</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js" type="module"></script>
+    <script defer="" src="js/data.js"></script>
+    <script defer="" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav aria-label="Main navigation" class="navbar container">
+        <a class="navbar-brand brand" href="index.html">FORM<span>/</span>FUTURE<sup>®</sup></a>
+        <div class="navbar-nav desktop-nav">
+          <a class="nav-link" href="index.html">Exhibition</a>
+          <a class="nav-link" href="detail.html">Featured</a>
+          <a aria-current="page" class="nav-link active" href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions d-flex gap-2 align-items-center">
+          <span aria-live="polite" class="saved-badge" role="status">Saved: <span id="savedCount">0</span></span>
+          <button aria-pressed="false" class="btn-subtle theme-secondary" id="themeBtn" type="button">Dark mode</button>
+          <button aria-controls="menuDrawer" aria-label="Open navigation" class="btn-subtle theme-secondary mobile-menu" data-bs-target="#menuDrawer" data-bs-toggle="drawer" type="button">Menu</button>
+        </div>
+      </nav>
+    </header>
+    <dialog aria-labelledby="drawerTitle" class="drawer drawer-end" id="menuDrawer">
+      <div class="drawer-header">
+        <h2 class="drawer-title" id="drawerTitle">Navigation</h2>
+        <button class="btn-subtle theme-secondary" data-bs-dismiss="drawer" type="button">Close</button>
+      </div>
+      <div class="drawer-body">
+        <nav aria-label="Mobile navigation" class="drawer-links">
+          <a class="nav-link" href="index.html">Exhibition</a>
+          <a class="nav-link" href="detail.html">Featured</a>
+          <a aria-current="page" class="nav-link active" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </dialog>
+    <main class="container contact-page" id="main">
+      <p class="eyebrow">03 / GET IN TOUCH</p>
+      <h1>LET'S <em>TALK.</em><span class="accent">↗</span></h1>
+      <p class="lead">Questions about the programme? Tell us what you are curious about!</p>
+      <div class="row g-4">
+        <div class="col-12 md:col-8">
+          <form class="contact-form" id="contactForm" novalidate="">
+            <p>All fields are required. This course project does not transmit your information.</p>
+            <div class="row g-3">
+              <div class="col-12 md:col-6">
+                <label class="form-label" for="firstName">First name</label>
+                <input aria-describedby="firstNameFeedback" autocomplete="given-name" class="form-control" id="firstName" name="firstName" required="">
+                <div class="invalid-feedback" id="firstNameFeedback"></div>
+              </div>
+              <div class="col-12 md:col-6">
+                <label class="form-label" for="lastName">Last name</label>
+                <input aria-describedby="lastNameFeedback" autocomplete="family-name" class="form-control" id="lastName" name="lastName" required="">
+                <div class="invalid-feedback" id="lastNameFeedback"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="email">Email</label>
+                <input aria-describedby="emailFeedback" autocomplete="email" class="form-control" id="email" name="email" required="" type="email">
+                <div class="invalid-feedback" id="emailFeedback"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="topic">Topic</label>
+                <select aria-describedby="topicFeedback" class="form-select" id="topic" name="topic" required="">
+                  <option value="">Choose a topic</option>
+                  <option>Exhibition inquiry</option>
+                  <option>Registration interest</option>
+                  <option>Accessibility</option>
+                  <option>Other</option>
+                </select>
+                <div class="invalid-feedback" id="topicFeedback"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label" for="message">Message</label>
+                <textarea aria-describedby="charCount messageFeedback" class="form-control" id="message" maxlength="500" minlength="10" name="message" required="" rows="5"></textarea>
+                <p aria-live="polite" id="charCount" role="status">0 / 500 characters</p>
+                <div class="invalid-feedback" id="messageFeedback"></div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input aria-describedby="consentFeedback" class="form-check-input" id="consent" name="consent" required="" type="checkbox">
+                  <label class="form-check-label" for="consent">I understand that this is a demo inquiry form.</label>
+                </div>
+                <div class="invalid-feedback" id="consentFeedback"></div>
+              </div>
+              <div class="col-12">
+                <button class="btn-solid theme-primary" type="submit">Send inquiry ↗</button>
+              </div>
+            </div>
+            <p class="confirmation" id="confirmBox" role="status"></p>
+          </form>
+        </div>
+        <aside class="col-12 md:col-4">
+          <div class="metadata">
+            <p class="eyebrow">THE EXHIBITION / 2026</p>
+            <h2>FORM / FUTURE</h2>
+            <p>The Foundry, Toronto </p>
+            <p>12–15 November 2026<br/>Free admission</p>
+            <a href="index.html#programme">Explore the programme ↗</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="container site-footer">
+      <span>© 2026 FORM / FUTURE</span>
+      <span>CCT360 PROJECT 2 · FICTIONAL EXHIBITION</span>
+      <a href="#main">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
