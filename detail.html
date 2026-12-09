@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="FORM / FUTURE — a fictional exhibition of art, space and material design." name="description">
+    <title>Exhibition details — FORM / FUTURE</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js" type="module"></script>
+    <script defer="" src="js/data.js"></script>
+    <script defer="" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav aria-label="Main navigation" class="navbar container">
+        <a class="navbar-brand brand" href="index.html">FORM<span>/</span>FUTURE<sup>®</sup></a>
+        <div class="navbar-nav desktop-nav">
+          <a class="nav-link" href="index.html">Exhibition</a>
+          <a aria-current="page" class="nav-link active" href="detail.html">Featured</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions d-flex gap-2 align-items-center">
+          <span aria-live="polite" class="saved-badge" role="status">Saved: <span id="savedCount">0</span></span>
+          <button aria-pressed="false" class="btn-subtle theme-secondary" id="themeBtn" type="button">Dark mode</button>
+          <button aria-controls="menuDrawer" aria-label="Open navigation" class="btn-subtle theme-secondary mobile-menu" data-bs-target="#menuDrawer" data-bs-toggle="drawer" type="button">Menu</button>
+        </div>
+      </nav>
+    </header>
+    <dialog aria-labelledby="drawerTitle" class="drawer drawer-end" id="menuDrawer">
+      <div class="drawer-header">
+        <h2 class="drawer-title" id="drawerTitle">Navigation</h2>
+        <button class="btn-subtle theme-secondary" data-bs-dismiss="drawer" type="button">Close</button>
+      </div>
+      <div class="drawer-body">
+        <nav aria-label="Mobile navigation" class="drawer-links">
+          <a class="nav-link" href="index.html">Exhibition</a>
+          <a aria-current="page" class="nav-link active" href="detail.html">Featured</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </dialog>
+    <main class="container detail-page" id="main">
+      <a class="back-link" href="index.html#programme">← BACK TO THE PROGRAMME</a>
+      <p class="eyebrow" id="detailCategory">FEATURED INSTALLATION</p>
+      <h1 class="detail-title" id="detailTitle">Material Futures</h1>
+      <p class="lead" id="detailLead"></p>
+      <div class="row g-4">
+        <article class="col-12 md:col-8">
+          <figure class="detail-figure">
+            <img alt="Polished looping chrome sculpture with orange reflections against a warm neutral wall" id="detailImage" src="images/installation.webp">
+            <figcaption>FORM / FUTURE — CONCEPT ARTWORK</figcaption>
+          </figure>
+          <h2>Another way of seeing.</h2>
+          <p id="detailOverview"></p>
+          <div class="d-none" id="extraText">
+            <p id="detailMore"></p>
+            <p>Each fictional study invites visitors to consider the relationship between form, function and the way an audience experiences a space.</p>
+          </div>
+          <button aria-controls="extraText" aria-expanded="false" class="btn-subtle theme-secondary" id="readMoreBtn" type="button">Read more</button>
+          <h2 class="mt-4">Frequently asked questions</h2>
+          <div class="accordion" id="faq">
+            <details class="accordion-item">
+              <summary class="accordion-header">Is admission free?<span class="accordion-icon"></span></summary>
+              <div class="accordion-body">Yes. All exhibitions in this fictional programme are free.</div>
+            </details>
+            <details class="accordion-item">
+              <summary class="accordion-header">Can I save exhibitions?<span class="accordion-icon"></span></summary>
+              <div class="accordion-body">Use the Save buttons on the exhibition page to keep a list of favourites in this browser.</div>
+            </details>
+            <details class="accordion-item">
+              <summary class="accordion-header">How can I get more information?<span class="accordion-icon"></span></summary>
+              <div class="accordion-body">Visit the contact page to try the inquiry form. It is a demonstration and does not send messages.</div>
+            </details>
+          </div>
+        </article>
+        <aside class="col-12 md:col-4">
+          <div class="metadata">
+            <h2>Exhibition notes ↘</h2>
+            <dl>
+              <dt>ARTIST</dt>
+              <dd>FORM / FUTURE Studio (fictional)</dd>
+              <dt>CATEGORY</dt>
+              <dd id="metaCategory"></dd>
+              <dt>DATE</dt>
+              <dd id="metaDate"></dd>
+              <dt>VENUE</dt>
+              <dd id="metaLocation"></dd>
+              <dt>MATERIALS</dt>
+              <dd id="metaMaterials"></dd>
+            </dl>
+            <h3>At a glance</h3>
+            <div class="stats-grid">
+              <div><strong>FREE</strong><span>Admission</span></div>
+              <div><strong>01</strong><span>Concept study</span></div>
+              <div><strong>ALL</strong><span>Audiences</span></div>
+              <div><strong>002</strong><span>Issue</span></div>
+            </div>
+            <a class="btn-solid theme-primary mt-3" href="contact.html">Make an inquiry ↗</a>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="container site-footer">
+      <span>© 2026 FORM / FUTURE</span>
+      <span>CCT360 PROJECT 2 · FICTIONAL EXHIBITION</span>
+      <a href="#main">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
