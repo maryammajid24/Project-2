@@ -1,0 +1,452 @@
+/* FORM / FUTURE: shared design tokens and Bootstrap primary overrides. */
+:root {
+  --paper: #f4f1e9;
+  --ink: #201e1c;
+  --orange: #b93816;
+  --line: #c5bdb0;
+  --panel: #fffdf8;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-7: 4rem;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-editorial: Georgia, serif;
+  --font-meta: "Courier New", monospace;
+  --radius: 0.25rem;
+  --bs-primary-base: var(--orange);
+  --bs-primary-bg: var(--orange);
+  --bs-primary-fg: var(--orange);
+  --bs-primary-fg-emphasis: #8a2a10;
+  --bs-primary-contrast: #ffffff;
+  --bs-primary-bg-subtle: #fae0d5;
+  --bs-primary-bg-muted: #f2bda9;
+  --bs-primary-border: #b93816;
+  --bs-primary-focus-ring: #f18b65;
+}
+[data-bs-theme="dark"] {
+  --paper: #1c1d1f;
+  --ink: #f7f1e8;
+  --orange: #ffad89;
+  --line: #56514c;
+  --panel: #292a2b;
+  --bs-primary-contrast: #201e1c;
+  --bs-primary-fg-emphasis: #ffc3a7;
+  --bs-primary-bg-subtle: #4a3028;
+  --bs-primary-bg-muted: #70402e;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+img {
+  max-width: 100%;
+  display: block;
+  width: 100%;
+}
+a {
+  color: var(--orange);
+}
+:focus-visible {
+  outline: 3px solid var(--orange) !important;
+  outline-offset: 4px;
+}
+.skip-link {
+  position: absolute;
+  top: -5rem;
+  left: 1rem;
+  padding: .75rem;
+  background: var(--panel);
+  z-index: 9999;
+}
+.skip-link:focus {
+  top: .5rem;
+}
+.site-header {
+  border-bottom: 1px solid var(--line);
+}
+.navbar {
+  gap: .7rem;
+  min-height: 76px;
+}
+.brand {
+  color: var(--ink);
+  font-weight: 900;
+  font-size: clamp(1.1rem, 2.4vw, 1.6rem);
+  letter-spacing: -.08em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.brand span, .accent {
+  color: var(--orange);
+}
+.brand sup {
+  font-size: .55em;
+  margin-left: .25em;
+}
+.desktop-nav {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.nav-link {
+  color: var(--ink);
+  font-size: .9rem;
+}
+.nav-link.active {
+  color: var(--orange);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.nav-actions {
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+.saved-badge {
+  font-size: .8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: .45rem .6rem;
+  white-space: nowrap;
+}
+.mobile-menu {
+  display: none;
+}
+.drawer-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+}
+.hero {
+  padding-top: 2.25rem;
+}
+.eyebrow, figcaption, .hero-meta, .card-meta, .site-footer, dt, .back-link {
+  font-family: var(--font-meta);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+}
+.eyebrow span {
+  color: var(--orange);
+}
+h1, h2, h3 {
+  color: var(--ink);
+}
+h1 {
+  font-size: clamp(3.4rem, 10vw, 9rem);
+  font-weight: 900;
+  letter-spacing: -.085em;
+  line-height: .86;
+  margin: 1.1rem 0 1.4rem;
+  overflow-wrap: anywhere;
+}
+h1 em, h2 em {
+  font-family: var(--font-editorial);
+  font-weight: 400;
+  letter-spacing: -.055em;
+}
+h2 {
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+.hero-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  border-top: 1px solid var(--line);
+  padding: .8rem 0;
+}
+.hero-figure, .detail-figure {
+  margin: 0;
+  position: relative;
+}
+.hero-figure img {
+  aspect-ratio: 1.72;
+  object-fit: cover;
+}
+figcaption {
+  padding: var(--space-2) var(--space);
+  background: var(--ink);
+  color: var(--paper);
+}
+.hero-panel, .metadata, .contact-form {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: clamp(1rem, 2.5vw, 2rem);
+  border-radius: var(--radius);
+}
+.hero-panel {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+}
+.hero-panel h2 {
+  font-size: clamp(1.8rem, 3vw, 2.9rem);
+  line-height: 1.02;
+}
+.hero-facts {
+  margin: auto 0 1rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: .5rem 1rem;
+}
+.hero-facts dd {
+  margin: 0;
+  font-size: .85rem;
+}
+.btn-solid, .btn-subtle {
+  border-radius: var(--radius);
+  font-weight: 700;
+}
+.programme {
+  padding: 3.5rem 0;
+}
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .5rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+.section-heading h2, .closing h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1;
+  margin-bottom: .5rem;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+.card {
+  background: var(--panel);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.card img {
+  aspect-ratio: 1.6;
+  object-fit: cover;
+}
+.card-body {
+  padding: var(--space);
+}
+.card-title {
+  font-size: 1.35rem;
+  margin-top: .6rem;
+}
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: .4rem;
+  color: var(--orange);
+}
+.card-actions {
+  display: flex;
+  gap: .5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.save-btn.is-saved {
+  background: var(--orange);
+  color: var(--bs-primary-contrast);
+  border-color: var(--orange);
+}
+.closing {
+  padding: var(--space-5);
+  border: 1px solid var(--line);
+  background: var(--panel);
+  margin-bottom: var(--space-6);
+}
+/* Custom Flexbox layout, independent of Bootstrap utilities. */
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-block: var(--space-4);
+  margin-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+.detail-page, .contact-page {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+.detail-title, .contact-page h1 {
+  font-size: clamp(3rem, 7.5vw, 7rem);
+}
+.detail-page .lead, .contact-page .lead {
+  max-width: 48rem;
+  margin-bottom: 2rem;
+}
+.detail-figure {
+  margin-bottom: 1.5rem;
+}
+.metadata dd {
+  margin: .3rem 0 1rem;
+}
+.metadata dt {
+  color: var(--orange);
+}
+/* Custom CSS Grid, independent of Bootstrap utilities. */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: .6rem;
+}
+.stats-grid div {
+  padding: .85rem;
+  border: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+.stats-grid strong {
+  font-size: 1.3rem;
+  color: var(--orange);
+}
+.stats-grid span {
+  font-size: .8rem;
+}
+#charCount {
+  font-size: .85rem;
+  margin: .4rem 0 0;
+}
+.confirmation {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+.invalid-feedback:not(:empty) {
+  display: block;
+}
+@media (max-width: 767.98px) {
+  .desktop-nav {
+    display: none;
+  }
+  .mobile-menu {
+    display: inline-flex;
+  }
+  .navbar {
+    padding-block: .8rem;
+  }
+  .nav-actions {
+    margin-left: 0;
+  }
+  .hero {
+    padding-top: 1.5rem;
+  }
+  .hero-meta {
+    font-size: .65rem;
+  }
+  .programme {
+    padding: 2.5rem 0;
+  }
+}
+/* Keep the custom palet on both color modes, including links styled as buttons. */
+.theme-primary {
+  --bs-theme-base: var(--orange);
+  --bs-theme-bg: var(--orange);
+  --bs-theme-fg: var(--orange);
+  --bs-theme-contrast: var(--bs-primary-contrast);
+}
+.btn-solid.theme-primary, a.btn-solid.theme-primary {
+  background-color: var(--orange);
+  border-color: var(--orange);
+  color: var(--bs-primary-contrast);
+  text-decoration: none;
+}
+.btn-solid.theme-primary:hover, a.btn-solid.theme-primary:hover {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+.navbar {
+  background: transparent;
+}
+.card-title {
+  font-weight: 800;
+}
+[data-bs-theme="dark"] .btn-solid.theme-primary,
+[data-bs-theme="dark"] a.btn-solid.theme-primary,
+[data-bs-theme="dark"] .save-btn.is-saved {
+  color: #201e1c;
+  background-color: var(--orange);
+  border-color: var(--orange);
+}
+[data-bs-theme="dark"] .btn-solid.theme-primary:hover,
+[data-bs-theme="dark"] a.btn-solid.theme-primary:hover {
+  background-color: #f7f1e8;
+  border-color: #f7f1e8;
+}
+
+/* Hero shortcuts use native links and remain visible at every viewport. */
+.hero-quick-links {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+  padding-top: var(--space);
+  margin-top: var(--space-2);
+}
+
+.hero-quick-links .eyebrow {
+  color: var(--orange);
+  margin-bottom: var(--space-2);
+}
+
+.hero-quick-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding-block: var(--space-2);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-quick-links a span {
+  color: var(--orange);
+}
+
+.hero-quick-links a:hover {
+  color: var(--orange);
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .hero-figure {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .hero-figure img {
+    flex: 1;
+    min-height: 0;
+  }
+}
+
+/* Align the mobile navigation with the page gutters. */
+@media (max-width: 767.98px) {
+  .navbar {
+    padding-inline: 0.75rem;
+  }
+
+  .nav-actions {
+    width: 100%;
+  }
+}
