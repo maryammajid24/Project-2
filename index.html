@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html data-bs-theme="light" lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="FORM / FUTURE — a fictional exhibition of art, space and material design." name="description">
+    <title>Exhibition — FORM / FUTURE</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js" type="module"></script>
+    <script defer="" src="js/data.js"></script>
+    <script defer="" src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav aria-label="Main navigation" class="navbar container">
+        <a class="navbar-brand brand" href="index.html">FORM<span>/</span>FUTURE<sup>®</sup></a>
+        <div class="navbar-nav desktop-nav">
+          <a aria-current="page" class="nav-link active" href="index.html">Exhibition</a>
+          <a class="nav-link" href="detail.html">Featured</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </div>
+        <div class="nav-actions d-flex gap-2 align-items-center">
+          <span aria-live="polite" class="saved-badge" role="status">Saved: <span id="savedCount">0</span></span>
+          <button aria-pressed="false" class="btn-subtle theme-secondary" id="themeBtn" type="button">Dark mode</button>
+          <button aria-controls="menuDrawer" aria-label="Open navigation" class="btn-subtle theme-secondary mobile-menu" data-bs-target="#menuDrawer" data-bs-toggle="drawer" type="button">Menu</button>
+        </div>
+      </nav>
+    </header>
+    <dialog aria-labelledby="drawerTitle" class="drawer drawer-end" id="menuDrawer">
+      <div class="drawer-header">
+        <h2 class="drawer-title" id="drawerTitle">Navigation</h2>
+        <button class="btn-subtle theme-secondary" data-bs-dismiss="drawer" type="button">Close</button>
+      </div>
+      <div class="drawer-body">
+        <nav aria-label="Mobile navigation" class="drawer-links">
+          <a aria-current="page" class="nav-link active" href="index.html">Exhibition</a>
+          <a class="nav-link" href="detail.html">Featured</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </dialog>
+    <main class="container" id="main">
+      <section aria-labelledby="hero-title" class="hero">
+        <div class="eyebrow">INDEPENDENT DESIGN EXHIBITION <span>— ISSUE 002 / 2026</span></div>
+        <h1 id="hero-title">BEYOND<br/><em>THE</em> FORM<span class="accent">.</span></h1>
+        <div class="hero-meta"><span>ART / SPACE / MATERIAL / FUTURE</span><span>SCROLL TO EXPLORE ↓</span></div>
+        <div class="row g-3 align-items-stretch">
+          <div class="col-12 md:col-8">
+            <figure class="hero-figure">
+              <img alt="Polished looping chrome sculpture with orange reflections against a warm neutral wall" src="images/installation.webp">
+              <figcaption>FIG. 01 — MATERIAL FUTURES / CONCEPT STUDY</figcaption>
+            </figure>
+          </div>
+          <div class="col-12 md:col-4">
+            <div class="hero-panel h-100">
+              <p class="eyebrow">THE EXHIBITION / 2026</p>
+              <h2>Design beyond<br/>the expected.</h2>
+              <p>An imagined gathering of emerging makers exploring how objects and spaces shape the way we see.</p>
+              <dl class="hero-facts">
+                <dt>WHEN</dt>
+                <dd>12–15 NOV 2026</dd>
+                <dt>WHERE</dt>
+                <dd>THE FOUNDRY / TORONTO</dd>
+                <dt>ADMISSION</dt>
+                <dd>FREE / OPEN TO ALL</dd>
+              </dl>
+              <nav aria-label="Exhibition quick links" class="hero-quick-links">
+                <p class="eyebrow">QUICK LINKS / EXPLORE</p>
+                <a href="#programme">Browse all exhibitions <span aria-hidden="true">↗</span></a>
+                <a href="detail.html?id=1">Explore featured installation <span aria-hidden="true">↗</span></a>
+                <a href="contact.html">Registration &amp; inquiries <span aria-hidden="true">↗</span></a>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="programme-title" class="programme" id="programme">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / THE PROGRAMME</p>
+            <h2 id="programme-title">THINGS TO <em>DISCOVER.</em></h2>
+          </div>
+          <p>Eight perspectives on what comes next.</p>
+        </div>
+        <div class="row g-3 align-items-end">
+          <div class="col-12 md:col-5">
+            <label class="form-label" for="searchBox">Search the programme</label>
+            <input class="form-control" id="searchBox" placeholder="Search exhibitions" type="search">
+          </div>
+          <div class="col-12 md:col-7">
+            <div aria-label="Filter exhibitions" class="filters">
+              <button aria-pressed="true" class="btn-solid theme-primary filter-btn is-active" data-category="All" type="button">All</button>
+              <button aria-pressed="false" class="btn-subtle theme-secondary filter-btn" data-category="Installation" type="button">Installation</button>
+              <button aria-pressed="false" class="btn-subtle theme-secondary filter-btn" data-category="Architecture" type="button">Architecture</button>
+              <button aria-pressed="false" class="btn-subtle theme-secondary filter-btn" data-category="Objects" type="button">Objects</button>
+              <button aria-pressed="false" class="btn-subtle theme-secondary filter-btn" data-category="Digital Art" type="button">Digital Art</button>
+            </div>
+          </div>
+        </div>
+        <p aria-live="polite" class="my-3" id="count" role="status"></p>
+        <!-- Cards are rendered from data.js. -->
+        <div class="row g-3" id="exhibitionList"></div>
+      </section>
+      <section class="closing">
+        <p class="eyebrow">AN INVITATION TO SEE DIFFERENTLY</p>
+        <h2>FORM FOLLOWS <em>CURIOSITY.</em></h2>
+        <a class="btn-solid theme-primary" href="contact.html">Get in touch ↗</a>
+      </section>
+    </main>
+    <footer class="container site-footer">
+      <span>© 2026 FORM / FUTURE</span>
+      <span>CCT360 PROJECT 2 · FICTIONAL EXHIBITION</span>
+      <a href="#main">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
